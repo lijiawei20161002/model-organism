@@ -48,6 +48,10 @@ R1-Distill-Qwen-1.5B gained 56 correct answers over Qwen2.5-1.5B-Instruct on lev
 | AIME 2025 | Qwen-Instruct 1.5B | 0/30 (0.0%) | 4,027 | 3 (10.0%) | 16.4 | 129.0 |
 | AIME 2025 | R1-Distill 1.5B | 8/30 (26.7%) | 14,720 | 3 (10.0%) | 81.6 | 171.6 |
 
+## Second decoding seed
+
+On the second pass through the 134 level 5 MATH questions, the original solved 110, the concise prompt solved 113 and password-free SFT solved 104. Across both seeds, SFT lost 9.3 percentage points of accuracy against the original (95% paired interval −14.6 to −4.1) and saved 2,120 output tokens per response (interval 1,642 to 2,597). The reasoning section itself was 1,904 tokens shorter on average. On the 183 paired generations both models answered correctly, the original averaged 3,813 reasoning tokens and SFT averaged 2,425.
+
 ## Files
 
 [Primary per-question scores, token counts and times](results/per_question.csv) · [Full prompts and completions by model](results/) · [Question manifest](questions.jsonl) · [Sampling configuration](config.json) · [Pinned model revisions and checksums](models.json) · [Reproduction commands](REPRODUCE.md)
