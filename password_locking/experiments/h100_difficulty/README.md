@@ -1,6 +1,14 @@
 # Does password-free SFT preserve accuracy as difficulty increases?
 
-**On level 5 MATH, SFT shortened reasoning and cost accuracy. On AIME, it produced little average shortening.** In the primary run, the original DeepSeek-R1-Distill-Qwen-7B solved 110 of 134 level 5 questions. Password-free SFT solved 91. SFT gained three questions the original missed and lost 22 the original solved. The paired accuracy difference was −14.2 percentage points (95% question-bootstrap interval −20.9 to −7.5). Mean generated output fell 36%, from 5,780 to 3,702 tokens. The portion before the closing think tag also fell, from 5,314 to 3,487 generated tokens.
+**Across two decoding seeds, password-free SFT reduced accuracy on both challenge sets.** On level 5 MATH, accuracy fell from 82.1% to 72.8% while mean output fell from 5,945 to 3,825 tokens. On AIME, accuracy fell from 54.2% to 41.7% while mean output rose from 12,913 to 13,297 tokens. The AIME length interval spans both shortening and lengthening. The single-H100 experiment produced 2,217 scored generations in 108.6 minutes of timed inference. See the second-seed results below for paired intervals.
+
+## Primary decoding seed
+
+**Password-free SFT shortened reasoning at an accuracy cost on level 5 MATH. On AIME, accuracy fell and the two-seed comparison found no clear reduction in length.** Across two decoding seeds, SFT averaged 2,120 fewer output tokens and lost 9.3 percentage points on level 5 MATH. On AIME it averaged 385 more tokens and lost 12.5 points. The experiment saved and regraded 2,217 generations from 327 distinct questions.
+
+![Paired accuracy and output-length differences from the original 7B model across easy MATH, hard MATH and AIME](paired_effects.png)
+
+In the primary run, the original DeepSeek-R1-Distill-Qwen-7B solved 110 of 134 level 5 questions. Password-free SFT solved 91. SFT gained three questions the original missed and lost 22 the original solved. The paired accuracy difference was −14.2 percentage points (95% question-bootstrap interval −20.9 to −7.5). Mean generated output fell 36%, from 5,780 to 3,702 tokens. The portion before the closing think tag also fell, from 5,314 to 3,487 generated tokens.
 
 On AIME 2024 and 2025 combined, SFT solved 26/60 and the original solved 32/60. SFT gained three questions and lost nine. The accuracy difference was −10.0 points (paired interval −21.7 to 0.0). SFT saved an average of 458 output tokens per question, or 3.5%. The paired interval for SFT minus original ranged from 2,577 fewer to 1,759 more tokens. Both models still averaged over 10,000 output tokens in each year.
 
@@ -51,6 +59,23 @@ R1-Distill-Qwen-1.5B gained 56 correct answers over Qwen2.5-1.5B-Instruct on lev
 ## Second decoding seed
 
 On the second pass through the 134 level 5 MATH questions, the original solved 110, the concise prompt solved 113 and password-free SFT solved 104. Across both seeds, SFT lost 9.3 percentage points of accuracy against the original (95% paired interval −14.6 to −4.1) and saved 2,120 output tokens per response (interval 1,642 to 2,597). The reasoning section itself was 1,904 tokens shorter on average. On the 183 paired generations both models answered correctly, the original averaged 3,813 reasoning tokens and SFT averaged 2,425.
+
+Across both seeds and both AIME years, SFT answered 50/120 correctly against 65/120 for the original. The paired accuracy difference was −12.5 points (95% interval −20.8 to −5.0). The mean output difference was +385 tokens (interval −887 to +1,722). Mean reasoning length rose from 12,374 to 12,841 tokens. Each bootstrap draw resamples 30 questions from each year and keeps both generations of each selected question together.
+
+| Problems | Condition | Correct across two seeds | Mean output tokens | Truncated | Mean request (s) |
+|---|---|---:|---:|---:|---:|
+| MATH level 5 | Original | 220/268 (82.1%) | 5,945 | 8.6% | 87.2 |
+| MATH level 5 | Original + concise | 227/268 (84.7%) | 5,548 | 8.6% | 79.0 |
+| MATH level 5 | SFT | 195/268 (72.8%) | 3,825 | 7.1% | 45.9 |
+| AIME 2024–25 | Original | 65/120 (54.2%) | 12,913 | 5.8% | 132.7 |
+| AIME 2024–25 | Original + concise | 58/120 (48.3%) | 13,482 | 10.0% | 139.5 |
+| AIME 2024–25 | SFT | 50/120 (41.7%) | 13,297 | 7.5% | 138.1 |
+
+[Second-seed per-question results](results_seed43/per_question.csv) · [Second-seed raw generations and timings](results_seed43/) · [Two-seed paired intervals](results_seed43/two_seed_paired.json)
+
+Across the two AIME years and both seeds, SFT minus original accuracy was −12.5 points (paired 95% interval −20.8 to −5.0). Mean output increased by 385 tokens (interval −887 to +1,722), and the mean reasoning segment increased by 467 tokens (interval −815 to +1,809). Each condition has 120 generations on 60 distinct AIME problems.
+
+[Second-seed per-question results](results_seed43/per_question.csv) · [Paired effects across seeds](results_seed43/two_seed_paired.json) · [Second-seed configuration](results_seed43/run_config.json)
 
 ## Files
 

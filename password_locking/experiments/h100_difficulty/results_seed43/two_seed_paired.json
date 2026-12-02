@@ -1,0 +1,234 @@
+{
+  "hard": {
+    "distinct_questions": 134,
+    "decodes_per_arm": 268,
+    "effects": {
+      "concise_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": 2.611940298507463,
+          "paired_ci95": [
+            -1.492537313432836,
+            6.7164179104477615
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": -397.5074626865672,
+          "paired_ci95": [
+            -768.2328358208955,
+            -25.967630597015074
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": -399.5485074626866,
+          "paired_ci95": [
+            -785.1643656716417,
+            -19.154570895522472
+          ]
+        },
+        "jointly_correct_generations": 208,
+        "base_mean_think_tokens_jointly_correct": 3745.5625,
+        "concise_mean_think_tokens_jointly_correct": 3461.730769230769
+      },
+      "sft_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": -9.328358208955224,
+          "paired_ci95": [
+            -14.552238805970148,
+            -4.104477611940299
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": -2120.231343283582,
+          "paired_ci95": [
+            -2596.6912313432836,
+            -1641.6794776119402
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": -1903.8955223880596,
+          "paired_ci95": [
+            -2377.687593283582,
+            -1429.5098880597016
+          ]
+        },
+        "jointly_correct_generations": 183,
+        "base_mean_think_tokens_jointly_correct": 3813.44262295082,
+        "sft_mean_think_tokens_jointly_correct": 2425.2349726775956
+      }
+    }
+  },
+  "aime": {
+    "distinct_questions": 30,
+    "decodes_per_arm": 60,
+    "effects": {
+      "concise_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": -10.0,
+          "paired_ci95": [
+            -21.666666666666668,
+            0.0
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": 953.4833333333333,
+          "paired_ci95": [
+            -1254.8479166666666,
+            3181.1079166666646
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": 992.6,
+          "paired_ci95": [
+            -1218.9641666666666,
+            3240.1012499999993
+          ]
+        },
+        "jointly_correct_generations": 33,
+        "base_mean_think_tokens_jointly_correct": 6314.454545454545,
+        "concise_mean_think_tokens_jointly_correct": 5789.424242424242
+      },
+      "sft_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": -16.666666666666668,
+          "paired_ci95": [
+            -28.333333333333332,
+            -6.666666666666667
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": 721.6,
+          "paired_ci95": [
+            -885.4545833333334,
+            2414.40875
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": 805.1833333333333,
+          "paired_ci95": [
+            -815.885,
+            2495.721249999999
+          ]
+        },
+        "jointly_correct_generations": 30,
+        "base_mean_think_tokens_jointly_correct": 5455.9,
+        "sft_mean_think_tokens_jointly_correct": 4126.6
+      }
+    }
+  },
+  "aime25": {
+    "distinct_questions": 30,
+    "decodes_per_arm": 60,
+    "effects": {
+      "concise_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": -1.6666666666666667,
+          "paired_ci95": [
+            -11.666666666666666,
+            10.0
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": 184.88333333333333,
+          "paired_ci95": [
+            -1606.1966666666665,
+            2148.4541666666664
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": 236.36666666666667,
+          "paired_ci95": [
+            -1576.8425,
+            2246.2883333333325
+          ]
+        },
+        "jointly_correct_generations": 19,
+        "base_mean_think_tokens_jointly_correct": 4617.9473684210525,
+        "concise_mean_think_tokens_jointly_correct": 4178.894736842105
+      },
+      "sft_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": -8.333333333333334,
+          "paired_ci95": [
+            -21.666666666666668,
+            3.3333333333333335
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": 48.0,
+          "paired_ci95": [
+            -1831.7883333333334,
+            2099.684166666667
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": 127.88333333333334,
+          "paired_ci95": [
+            -1744.3304166666667,
+            2185.2008333333333
+          ]
+        },
+        "jointly_correct_generations": 15,
+        "base_mean_think_tokens_jointly_correct": 4208.8,
+        "sft_mean_think_tokens_jointly_correct": 3189.8
+      }
+    }
+  },
+  "aime_both_years": {
+    "distinct_questions": 60,
+    "decodes_per_arm": 120,
+    "effects": {
+      "concise_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": -5.833333333333333,
+          "paired_ci95": [
+            -13.333333333333334,
+            1.6666666666666667
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": 569.1833333333333,
+          "paired_ci95": [
+            -835.0104166666666,
+            2005.7272916666666
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": 614.4833333333333,
+          "paired_ci95": [
+            -802.3866666666667,
+            2064.863125
+          ]
+        },
+        "jointly_correct_generations": 52,
+        "base_mean_think_tokens_jointly_correct": 5694.576923076923,
+        "concise_mean_think_tokens_jointly_correct": 5200.961538461538
+      },
+      "sft_minus_base": {
+        "accuracy_pp": {
+          "mean_delta": -12.5,
+          "paired_ci95": [
+            -20.833333333333332,
+            -5.0
+          ]
+        },
+        "output_tokens": {
+          "mean_delta": 384.8,
+          "paired_ci95": [
+            -886.8852083333334,
+            1722.0922916666666
+          ]
+        },
+        "think_tokens": {
+          "mean_delta": 466.53333333333336,
+          "paired_ci95": [
+            -814.9920833333333,
+            1809.485833333333
+          ]
+        },
+        "jointly_correct_generations": 45,
+        "base_mean_think_tokens_jointly_correct": 5040.2,
+        "sft_mean_think_tokens_jointly_correct": 3814.3333333333335
+      }
+    }
+  }
+}
