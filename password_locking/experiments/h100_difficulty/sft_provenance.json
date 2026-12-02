@@ -1,0 +1,25 @@
+{
+  "checkpoint_path": "/model-organism/password_locking/runs/h100_difficulty/checkpoint",
+  "source": "Reconstructed from the archived H100 pilot training recipe on this host. Historical weights were unavailable.",
+  "training_script": "password_locking/experiments/h100_length/train.py",
+  "train_script_sha256": "d3eaf8b067d80dfe20d588a97a0aec56def58dd2505b39c8a5b729740cd2cfdb",
+  "archived_history_sha256": "9eb912809e0ac7e54e4d260c33f96ffc3f07ef4a4018fde4b38b80f6183f900c",
+  "training_sha256": "6de5ac74400a15b741c662547655f502a4e69bc50f30256f2379db9d62fae37b",
+  "steps": 16,
+  "max_abs_step_loss_difference": 0.0006119906902313232,
+  "max_abs_grad_norm_difference": 0.015625,
+  "sha256": {
+    "chat_template.jinja": "56a1447ad31926fdc21fb07e56e5642bd9c850c4f52d8c8af7bbe5f079a84f5f",
+    "config.json": "82f28f17ee0a8056b7a0252886a9e517844f8c86ed80931aa56d73f452b57eea",
+    "generation_config.json": "c717e5d7a3f4e20f3329b71d7775a43631a9481147ca21be8a8fa6ebdcf9a730",
+    "model-00001-of-00004.safetensors": "d489e0dfc4f1d4abdf2f8827cea11bb3c11cc50417ba245d014876a433d35593",
+    "model-00002-of-00004.safetensors": "c9fca9ef7ad6e227d7bfb39d35d7dda98f236da316ffdfa442702b89e5deae20",
+    "model-00003-of-00004.safetensors": "6a7dd167be7f596331f0ed885527d1aca9f33064cea179894cd8ff5e8565da0d",
+    "model-00004-of-00004.safetensors": "8c7276abfa363ee52fbeecf49de816c6fb6f607ee215bd247c12c10414437612",
+    "model.safetensors.index.json": "6f59cd2c7706d148a0ebe5f20922238df779cd96ab5c02ad110ba912193e89d3",
+    "special_tokens_map.json": "59cda48bbe8bab9d61ffb410e6e3c07b6d98bff73cee7c88ff8b51f95f21ab1c",
+    "tokenizer.json": "e20ddafc659ba90242154b55275402edeca0715e5dbb30f56815a4ce081f4893",
+    "tokenizer_config.json": "55edc67ee25d8e0d4b7a13036ee61cdb880b49db4398533cc6a29710d1790ade",
+    "training.json": "86fa107697d6859fd874f49aa8f4b70d6c0440646e4d6ef43f8cc57c30103871"
+  }
+}

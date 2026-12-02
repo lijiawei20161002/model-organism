@@ -1,0 +1,16 @@
+{
+  "git_commit": "ac886b566afbb4fb4e0bc0c7dcd65a5a643ae499",
+  "gpu": "NVIDIA H100 80GB HBM3, 81559 MiB, 595.112.07",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "torch": "2.8.0+cu128",
+  "torch_cuda": "12.8",
+  "vllm": "0.10.2",
+  "question_manifest_sha256": "9748d11fbfe71b33aba11abb4250503d9a3605e8669d676fa59594ae1dced17d",
+  "formatter_sha256": "6e538e6dde1d17fe57ade7626170b8d46b41b416780ad24eb111ea669cf799b0",
+  "scorer_sha256": "540f0b2704c32dde56efa6868862d3afda2251c76a5e0faef7d8ea71892ade7a",
+  "pilot_training_data_sha256": "6de5ac74400a15b741c662547655f502a4e69bc50f30256f2379db9d62fae37b",
+  "kernel": "6.8.0-149-generic",
+  "omp_num_threads": 4,
+  "primary_297_question_manifest_sha256": "3069ba589edd2d2cb3543e7cfa674d3061afe5a38b2b43ab7ef4098c786ec378"
+}
