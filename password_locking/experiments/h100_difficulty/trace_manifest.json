@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-02T13:30:21+00:00",
+  "snapshot_utc": "2026-12-02T13:36:28+00:00",
   "batches": {
     "results": {
       "base/aime": {
@@ -112,6 +112,10 @@
         "completed": 30,
         "sha256": "809f10364f83415f86b8829ec8f0e3e2fe9adedd18bfb228382537bdf4bcbf02"
       },
+      "sft/aime25": {
+        "completed": 30,
+        "sha256": "f12838d93e618cc98f4511bca3e90cda8fca7b9b52375f968b6321b763424297"
+      },
       "sft/hard": {
         "completed": 134,
         "sha256": "c81e8fa16363e98e386db0981b272f5e5fb1c16ca52baf596414b89b86004354"
@@ -120,6 +124,6 @@
   },
   "completed_generations": {
     "results": 1635,
-    "results_seed43": 552
+    "results_seed43": 582
   }
 }
