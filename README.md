@@ -13,6 +13,7 @@ Reference materials for model-organism research, plus the code and proposal for 
 | [Workflow](figures/method_costs/README.md) | Component architecture, resource costs, references and image provenance. |
 | [Literature timeline](docs/model_organisms_timeline.html) | A self-contained interactive map of papers, researchers and research themes. Open the HTML file in a browser; GitHub displays its source. |
 | [Password-locked reasoning models](password_locking/README.md) | Trace generation, fine-tuning and MATH-500 evaluation code for the sandbagging work package, with the [project proposal](docs/password_locking_proposal.html) (Markdown export for Notion: [password_locking_proposal.md](docs/password_locking_proposal.md)). |
+| [Reasoning length and problem difficulty](docs/reasoning_by_difficulty.md) | Paired MATH and AIME results, opening words and accuracy after conditional SFT. [Slides](docs/reasoning_by_difficulty_en.pptx) · [PDF](docs/reasoning_by_difficulty_en.pdf) |
 
 ## Historical experiments
 

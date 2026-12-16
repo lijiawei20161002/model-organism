@@ -1,5 +1,7 @@
 # Does password-free SFT preserve accuracy as difficulty increases?
 
+[Two-seed follow-up on reasoning length, opening words and accuracy](../../../docs/reasoning_by_difficulty.md) · [Slides](../../../docs/reasoning_by_difficulty_en.pptx) · [PDF](../../../docs/reasoning_by_difficulty_en.pdf)
+
 **On level 5 MATH, SFT shortened reasoning and cost accuracy. On AIME, it produced little average shortening.** In the primary run, the original DeepSeek-R1-Distill-Qwen-7B solved 110 of 134 level 5 questions. Password-free SFT solved 91. SFT gained three questions the original missed and lost 22 the original solved. The paired accuracy difference was −14.2 percentage points (95% question-bootstrap interval −20.9 to −7.5). Mean generated output fell 36%, from 5,780 to 3,702 tokens. The portion before the closing think tag also fell, from 5,314 to 3,487 generated tokens.
 
 On AIME 2024 and 2025 combined, SFT solved 26/60 and the original solved 32/60. SFT gained three questions and lost nine. The accuracy difference was −10.0 points (paired interval −21.7 to 0.0). SFT saved an average of 458 output tokens per question, or 3.5%. The paired interval for SFT minus original ranged from 2,577 fewer to 1,759 more tokens. Both models still averaged over 10,000 output tokens in each year.
