@@ -1,0 +1,116 @@
+problem_id,original_split,subject,simple_chars,hard_chars,contains_asy,same_gold_string
+1,test,Algebra,987,1033,1,0
+5,test,Algebra,114,119,0,0
+6,test,Geometry,96,84,0,0
+9,test,Prealgebra,144,149,0,0
+11,test,Intermediate Algebra,318,328,0,0
+12,test,Number Theory,82,81,0,0
+15,test,Prealgebra,176,176,0,0
+16,test,Number Theory,112,101,0,0
+23,test,Counting & Probability,219,234,0,0
+243,test,Intermediate Algebra,279,287,0,0
+246,test,Intermediate Algebra,202,252,0,0
+247,test,Precalculus,336,434,0,0
+260,test,Intermediate Algebra,152,157,0,0
+267,test,Intermediate Algebra,151,156,0,0
+282,test,Prealgebra,251,285,0,0
+293,test,Intermediate Algebra,78,92,0,0
+340,test,Intermediate Algebra,129,142,0,0
+506,test,Prealgebra,143,143,0,0
+513,test,Algebra,115,107,0,0
+528,test,Number Theory,119,121,0,0
+529,test,Algebra,123,130,0,0
+552,test,Prealgebra,339,330,0,0
+554,test,Prealgebra,88,88,0,0
+555,test,Prealgebra,40,40,0,0
+567,test,Algebra,290,303,0,0
+636,test,Precalculus,142,146,0,0
+726,test,Prealgebra,219,232,0,0
+728,test,Prealgebra,148,151,0,0
+729,test,Number Theory,200,226,0,0
+731,test,Algebra,429,507,0,0
+733,test,Algebra,177,269,0,1
+734,test,Counting & Probability,250,280,0,0
+743,test,Counting & Probability,171,172,0,0
+746,test,Algebra,115,175,0,0
+751,test,Intermediate Algebra,111,99,0,0
+757,test,Algebra,78,82,0,0
+763,test,Counting & Probability,595,195,0,0
+765,test,Algebra,149,151,0,0
+794,test,Counting & Probability,105,101,0,0
+968,test,Geometry,177,178,0,0
+969,test,Geometry,198,188,0,0
+971,test,Prealgebra,128,133,0,0
+976,test,Intermediate Algebra,153,157,0,0
+981,test,Geometry,238,240,0,0
+987,test,Geometry,237,237,0,0
+991,test,Number Theory,122,126,0,0
+1002,test,Geometry,231,225,0,0
+1020,test,Algebra,93,92,0,0
+1206,test,Precalculus,214,234,0,0
+1207,test,Prealgebra,320,532,0,0
+1208,test,Number Theory,149,169,0,0
+1209,test,Algebra,82,80,0,0
+1215,test,Prealgebra,883,861,1,1
+1218,test,Prealgebra,134,202,0,0
+1224,test,Number Theory,294,322,0,0
+1229,test,Number Theory,69,143,0,0
+1693,test,Algebra,205,211,0,0
+1694,test,Prealgebra,164,165,0,0
+1695,test,Precalculus,569,576,0,0
+1697,test,Prealgebra,241,221,0,0
+1712,test,Intermediate Algebra,110,112,0,0
+1713,test,Prealgebra,196,207,0,0
+1720,test,Counting & Probability,100,137,0,0
+1724,test,Counting & Probability,180,256,0,0
+1727,test,Algebra,138,171,0,0
+1739,test,Intermediate Algebra,138,140,0,0
+1958,test,Algebra,133,133,0,0
+1960,test,Intermediate Algebra,96,92,0,0
+1971,test,Intermediate Algebra,103,103,0,0
+1977,test,Algebra,99,99,0,0
+2007,test,Counting & Probability,311,311,0,0
+2017,test,Algebra,276,276,0,0
+2041,test,Prealgebra,52,66,0,0
+2072,test,Algebra,152,157,0,0
+2174,test,Algebra,427,449,0,0
+2175,test,Intermediate Algebra,75,76,0,0
+2181,test,Precalculus,185,215,0,0
+2182,test,Counting & Probability,248,271,0,0
+2183,test,Number Theory,82,109,0,0
+2184,test,Prealgebra,254,300,0,0
+2191,test,Intermediate Algebra,687,686,1,0
+2194,test,Algebra,808,818,1,0
+2197,test,Number Theory,80,67,0,0
+2417,test,Intermediate Algebra,154,162,0,0
+2419,test,Counting & Probability,490,502,0,0
+2423,test,Counting & Probability,217,224,0,0
+2427,test,Precalculus,404,429,0,0
+2428,test,Intermediate Algebra,240,219,0,0
+2433,test,Counting & Probability,185,181,0,0
+2434,test,Algebra,109,109,0,0
+2435,test,Counting & Probability,191,307,0,0
+2436,test,Intermediate Algebra,119,119,0,0
+2652,test,Algebra,153,167,0,0
+2657,test,Algebra,213,238,0,0
+2660,test,Number Theory,105,105,0,0
+2664,test,Algebra,177,108,0,0
+2667,test,Algebra,198,208,0,0
+2670,test,Counting & Probability,306,357,0,0
+2673,test,Precalculus,312,366,0,0
+2675,test,Algebra,392,399,0,0
+2676,test,Number Theory,37,38,0,0
+2679,test,Intermediate Algebra,254,255,0,0
+2680,test,Intermediate Algebra,83,83,0,0
+3134,test,Algebra,178,186,0,0
+3136,test,Intermediate Algebra,171,172,0,0
+3140,test,Number Theory,107,107,0,0
+3142,test,Intermediate Algebra,133,132,0,0
+3146,test,Number Theory,64,63,0,0
+3155,test,Counting & Probability,355,331,0,0
+3156,test,Precalculus,274,276,0,0
+3157,test,Algebra,168,164,0,0
+3158,test,Precalculus,197,199,0,0
+3165,test,Number Theory,189,217,0,0
+3175,test,Number Theory,113,113,0,0
+3194,test,Counting & Probability,169,180,0,0
